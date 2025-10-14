@@ -1,0 +1,9 @@
+1. 
+
+the do_something function returns that smallest perfect square 
+(thats greater than or equal to 0) thats greater than the input.
+
+2.
+
+the reason choose a preserved/non-preserved register for the different partial results 
+is because f gets rid of all of the caller saved registers every time it gets called

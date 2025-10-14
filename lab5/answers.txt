@@ -1,0 +1,21 @@
+1. 
+
+I used an apple mac air 2020, the cpu model is the Intel(R) Xeon(R) Gold 6438Y+
+
+2.
+
+polynomial2 was about 32% faster than polynomial1 and about 43% faster than polynomial3
+
+is_odd2 was about 45% faster than is_odd1 and about 49% slower than is_odd3
+
+mul2 was about 4% faster than mul1 and about 9% slower than mul3
+
+Note: these are just approximate percentages
+
+3.
+
+after applying -march=native, the c implementation for all 3 functions became a decent amount 
+faster except for the is_odd function. for polynomial3, it was about 40% faster, 
+for is_odd3, it was about 24% slower, and mul3 was about 7% faster
+
+Note: again, approximate percentages
